@@ -1,0 +1,19 @@
+body{
+    margin: 0;
+    height: 30vh;
+    
+    display: flex; 
+    justify-content: center;
+    align-items: flex-start;
+    background-color: rgb(231, 186, 127);
+    color: rgb(26, 19, 19);
+    
+}
+#taskinput{
+    font-size: 20px;
+    border-radius: 10px;
+}
+.addbtn{
+    font-size: 20px;
+    border-radius: 13px;
+}
